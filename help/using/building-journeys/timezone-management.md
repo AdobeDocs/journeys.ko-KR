@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 시간대 관리
 description: 표준 시간대 관리에 대해 알아보기
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="레거시" type="Informative"
 exl-id: c0e67849-caa0-4045-94ed-38e483054e1d
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '334'
+source-wordcount: '335'
 ht-degree: 23%
-
 ---
-
 # 시간대 관리 {#timezone_management}
 
 

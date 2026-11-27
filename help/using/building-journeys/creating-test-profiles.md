@@ -3,13 +3,12 @@ product: adobe campaign
 title: 테스트 프로필 만들기
 description: 테스트 프로필 만들기에 대해 알아보기
 exl-id: f1be46a8-04b9-4f40-b18e-9099099d2e1c
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+badge: label="레거시" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '685'
-ht-degree: 12%
-
+source-wordcount: '746'
+ht-degree: 11%
 ---
-
 # 테스트 프로필 만들기 {#create-test-profiles}
 
 
@@ -29,7 +28,7 @@ Adobe Experience Platform에서 테스트 프로필을 만드는 방법에는 �
 
 테스트 프로필을 만드는 것은 Adobe Experience Platform에서 일반 프로필을 만드는 것과 비슷합니다. 자세한 내용은 [실시간 고객 프로필 설명서](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html?lang=ko)를 참조하세요.
 
-## 사전 요구 사항{#test-profile-prerequisites}
+## 전제 조건{#test-profile-prerequisites}
 
 프로필을 만들 수 있으려면 먼저 Adobe Experience Platform에서 스키마와 데이터 세트를 만들어야 합니다.
 
@@ -52,7 +51,7 @@ mixin 목록이 스키마 개요 화면에 표시됩니다.
    ![](../assets/test-profiles-4.png)
 1. 스키마를 선택하고 **[!UICONTROL Schema properties]**&#x200B;에서 **[!UICONTROL Profile]** 옵션을 활성화하십시오.
    ![](../assets/test-profiles-5.png)
-1. **[!UICONTROL Save]** 아이콘을 클릭합니다.
+1. **[!UICONTROL Save]**&#x200B;을(를) 클릭합니다.
 
 >[!NOTE]
 >

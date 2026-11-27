@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 종료 활동
 description: 종료 활동에 대해 알아보기
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="레거시" type="Informative"
 exl-id: c2352bbe-f6a3-4815-9c43-2e170b3ba84c
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '112'
+source-wordcount: '113'
 ht-degree: 83%
-
 ---
-
 # 종료 활동{#section_vqp_4ft_dgb}
 
 

@@ -2,17 +2,13 @@
 product: adobe campaign
 title: distinct
 description: 기능 고유 사항에 대해 알아보기
-feature: Journeys
-role: Developer
-level: Experienced
+badge: label="레거시" type="Informative"
 exl-id: 034e4d77-2f0e-4117-9fd4-b9e35ef71a39
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '151'
-ht-degree: 6%
-
+source-wordcount: '152'
+ht-degree: 7%
 ---
-
 # distinct {#distinct}
 
 주어진 목록의 고유 값 또는 개체를 반환합니다. Null 항목은 무시됩니다.

@@ -1,18 +1,14 @@
 ---
 title: 단계 이벤트 필드 목록
 description: 단계 이벤트 필드 목록
-feature: Journeys
+badge: label="레거시" type="Informative"
 topic: Content Management
-role: User
-level: Intermediate
 exl-id: b7568080-b88c-415c-9d3f-cc1361664838
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '360'
+source-wordcount: '361'
 ht-degree: 31%
-
 ---
-
 # 단계 이벤트 필드 목록 {#sharing-field-list}
 
 

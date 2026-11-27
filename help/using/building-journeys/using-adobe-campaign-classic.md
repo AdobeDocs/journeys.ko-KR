@@ -3,17 +3,13 @@ product: adobe campaign
 solution: Journey Orchestration
 title: Adobe Campaign v7/v8 작업 사용
 description: Adobe Campaign v7/v8 작업에 대해 알아보기
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="레거시" type="Informative"
 exl-id: 4e59a256-d494-4407-a0a8-a2523eb1084e
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '219'
+source-wordcount: '220'
 ht-degree: 44%
-
 ---
-
 # Adobe Campaign v7/v8 사용 {#using_campaign_classic}
 
 

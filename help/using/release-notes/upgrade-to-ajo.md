@@ -6,10 +6,11 @@ exl-id: 887fd3bb-bcd3-4a6d-9817-43049c51ecba
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="레거시" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '772'
-ht-degree: 2%
+source-wordcount: '773'
+ht-degree: 3%
 ---
 # Journey Orchestration 환경을 Adobe Journey Optimizer으로 업그레이드{#ugrade-ajo}
 
@@ -27,7 +28,7 @@ Journey Orchestration은 Adobe Experience Platform을 기반으로 구축된 서
 
 <table>
 <tr>
-<th>다음 이전</th>
+<th>변경 전</th>
 <th>후</th>
 </tr>
 <tr>
@@ -40,7 +41,7 @@ Journey Orchestration은 Adobe Experience Platform을 기반으로 구축된 서
 
 <table>
 <tr>
-<th>다음 이전</th>
+<th>변경 전</th>
 <th>후</th>
 </tr>
 <tr>
@@ -72,7 +73,7 @@ Journey Orchestration은 Adobe Experience Platform을 기반으로 구축된 서
 
 <table>
 <tr>
-<th>다음 이전</th>
+<th>변경 전</th>
 <th>후</th>
 </tr>
 <tr>

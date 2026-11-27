@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 오케스트레이션 활동 정보
 description: 오케스트레이션 활동에 대해 알아보기
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="레거시" type="Informative"
 exl-id: 3c2de723-d990-43f5-b39d-2348de62bbcc
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '86'
+source-wordcount: '87'
 ht-degree: 75%
-
 ---
-
 # 오케스트레이션 활동 정보 {#concept_ksq_2rt_52b}
 
 

@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 여정 테스트
 description: 여정 테스트에 대해 알아보기
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="레거시" type="Informative"
 exl-id: be413905-0631-4229-a954-80a92651206d
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '1641'
+source-wordcount: '1642'
 ht-degree: 10%
-
 ---
-
 # 여정 테스트{#testing_the_journey}
 
 
@@ -146,7 +142,7 @@ curl -X POST \
 >
 >열거형을 예상하는 필드에 드롭다운이 표시됩니다. 사용 가능한 값 중 하나를 선택하면 됩니다.
 
-여정에 여러 이벤트가 포함된 경우 드롭다운 목록을 사용하여 이벤트를 선택합니다. 그리고 각 이벤트에 대해 전달된 필드와 이벤트 전송 실행을 구성합니다. 인터페이스는 이벤트 페이로드에 올바른 정보를 전달하고 정보 유형이 올바른지 확인하는 데 도움이 됩니다. 테스트 모드는 나중에 사용할 수 있도록 테스트 세션에 사용된 마지막 매개 변수를 저장합니다.
+여정에 여러 이벤트가 포함된 경우 드롭다운 목록을 사용하여 이벤트를 선택합니다. 그리고 각 이벤트에 대해 전달할 필드와 이벤트 전송 실행을 구성합니다. 인터페이스는 이벤트 페이로드에 올바른 정보를 전달하고 정보 유형이 올바른지 확인하는 데 도움이 됩니다. 테스트 모드는 나중에 사용할 수 있도록 테스트 세션에 사용된 마지막 매개 변수를 저장합니다.
 
 ![](../assets/journeytest4.png)
 

@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 프로필 업데이트
 description: 프로필 업데이트
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="레거시" type="Informative"
 exl-id: eaf2c795-0920-4b9c-9f06-801e43c1844b
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '398'
+source-wordcount: '399'
 ht-degree: 16%
-
 ---
-
 # 프로필 업데이트 {#update-profile}
 
 

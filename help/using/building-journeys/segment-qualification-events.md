@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 세그먼트 선별 이벤트
 description: 세그먼트 자격 이벤트에 대해 알아보기
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="레거시" type="Informative"
 exl-id: e8e54dbd-8178-4c70-907c-68eb4dc54da7
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '854'
+source-wordcount: '855'
 ht-degree: 7%
-
 ---
-
 # 세그먼트 선별 이벤트 {#segment-qualification}
 
 

@@ -2,17 +2,13 @@
 product: adobe campaign
 title: journeyStep 이벤트 ID 필드
 description: journeyStep 이벤트 ID 필드
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="레거시" type="Informative"
 exl-id: 9c0ff38f-51dd-40bd-8c19-d142b9c23308
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '112'
+source-wordcount: '113'
 ht-degree: 58%
-
 ---
-
 # journeyStep 이벤트 ID 필드 {#sharing-identity-fields}
 
 

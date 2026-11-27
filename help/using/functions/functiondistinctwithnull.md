@@ -2,17 +2,13 @@
 product: adobe campaign
 title: distinctWithNull
 description: distinctWithNull 함수에 대해 알아봅니다.
-feature: Journeys
-role: Developer
-level: Experienced
+badge: label="레거시" type="Informative"
 exl-id: 65a904c1-14ff-42b3-8f03-abb97ef47625
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '169'
-ht-degree: 5%
-
+source-wordcount: '170'
+ht-degree: 6%
 ---
-
 # distinctWithNull {#distinctWithNull}
 
 주어진 목록의 고유 값 또는 개체를 반환합니다. 목록에 null 항목이 하나 이상 있으면 반환된 목록에 null 항목이 표시됩니다.

@@ -1,18 +1,14 @@
 ---
 title: 단계 이벤트 필드 목록
 description: 레거시 필드
-feature: Journeys
+badge: label="레거시" type="Informative"
 topic: Content Management
-role: User
-level: Intermediate
 exl-id: c3667870-4aa5-4693-b6b7-ef2a3de8658e
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '99'
-ht-degree: 76%
-
+source-wordcount: '100'
+ht-degree: 77%
 ---
-
 # 레거시 필드 정보 {#sharing-legacy-fields}
 
 

@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 여정 종료
 description: 여정 종료 방법 알아보기
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="레거시" type="Informative"
 exl-id: 2d1b9d6b-0a53-436c-b251-ce77cb931aaa
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '411'
+source-wordcount: '412'
 ht-degree: 18%
-
 ---
-
 # 여정 종료
 
 
@@ -51,7 +47,7 @@ ht-degree: 18%
 
    ![](../assets/finish_drop_down_list.png)
 
-1. **[!UICONTROL Close to new entrances]** 아이콘을 클릭합니다. 대화 상자가 나타납니다.
+1. **[!UICONTROL Close to new entrances]**&#x200B;을(를) 클릭합니다. 대화 상자가 나타납니다.
 1. **[!UICONTROL Close to new entrances]**&#x200B;을(를) 클릭하여 확인합니다.
 
 ## 여정 중지
@@ -73,5 +69,5 @@ ht-degree: 18%
 
 ![](../assets/finish_drop_down_list.png)
 
-1. **[!UICONTROL Stop]** 아이콘을 클릭합니다. 대화 상자가 나타납니다.
+1. **[!UICONTROL Stop]**&#x200B;을(를) 클릭합니다. 대화 상자가 나타납니다.
 1. **[!UICONTROL Stop]**&#x200B;을(를) 클릭하여 확인합니다.

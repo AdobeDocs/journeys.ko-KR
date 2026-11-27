@@ -2,17 +2,13 @@
 product: adobe campaign
 title: 여정 간 이동
 description: 여정 간 이동
-feature: Journeys
-role: User
-level: Intermediate
+badge: label="레거시" type="Informative"
 exl-id: 520376aa-2cb5-46d6-8f21-3e03544f5da1
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '748'
-ht-degree: 13%
-
+source-wordcount: '833'
+ht-degree: 12%
 ---
-
 # 여정 간 이동 {#jump}
 
 

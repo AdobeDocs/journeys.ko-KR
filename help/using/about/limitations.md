@@ -2,25 +2,14 @@
 product: adobe campaign
 title: Journey Orchestration 제한 사항
 description: Journey Orchestration 제한 사항에 대해 자세히 알아보기
-feature: Journeys
-role: User
-level: Beginner
+badge: label="레거시" type="Informative"
 exl-id: fef039ae-c04d-4198-a082-4be27710255f
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-feature_v2:
-  - id: 7de3230f-9523-5ba5-8d5c-2313288b27ef
-    internal-label: Journeys
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-level_v2:
-  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
-    internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
-source-wordcount: '637'
+source-wordcount: '638'
 ht-degree: 60%
 ---
 # 제한 사항 {#limitations}
@@ -45,7 +34,7 @@ ht-degree: 60%
 ## 일반 작업 제한 사항
 
 * 오류가 발생하면 시스템에서 세 번 다시 시도합니다. 수신된 오류 메시지에 따라 재시도 횟수를 조정할 수 없습니다. 
-* 기본 제공 **반응** 이벤트를 사용하면 기본 작업에 반응할 수 있습니다([페이지](../building-journeys/reaction-events.md) 참조). 사용자 지정 작업을 통해 보낸 메시지에 반응하려면 전용 이벤트를 구성해야 합니다. 
+* 기본 제공 **반응** 이벤트를 사용하면 기본 작업에 반응할 수 있습니다([페이지](../building-journeys/reaction-events.md) 참조). 사용자 정의 액션을 통해 보낸 메시지에 반응하려면 전용 이벤트를 구성해야 합니다. 
 
 ## 여정 버전 제한 사항 {#journey-versions-limitations}
 
@@ -61,7 +50,7 @@ ht-degree: 60%
 
 ## 사용자 지정 작업 제한 사항
 
-* 사용자 정의 작업 URL은 동적 매개 변수를 지원하지 않습니다. 
+* 사용자 정의 액션 URL은 동적 매개 변수를 지원하지 않습니다. 
 * POST 및 PUT 호출 메서드만 지원됩니다. 
 * 쿼리 매개 변수 또는 헤더의 이름은 “.” 또는 &quot;$&quot;로 시작하면 안 됩니다. 
 * IP 주소는 허용되지 않습니다. 
