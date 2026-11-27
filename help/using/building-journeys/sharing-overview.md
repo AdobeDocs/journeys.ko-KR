@@ -3,11 +3,8 @@ product: adobe campaign
 title: 여정 단계 공유 개요
 description: 여정 단계 공유 개요
 badge: label="레거시" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 95ca5fdb-38b7-47a0-b1a9-b1b26bf8e5f5
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '547'
 ht-degree: 15%
@@ -69,4 +66,4 @@ Journey Orchestration 단계 이벤트는 [Adobe Customer Journey Analytics](htt
 
 * Customer Journey Analytics은 &quot;여정 단계 이벤트&quot; 데이터 세트를 수집합니다.
 * 연결된 &quot;Journey Orchestration에 대한 여정 단계 이벤트 스키마&quot;의 **profileID** 필드가 ID 필드로 정의되어 있습니다. 그런 다음 Customer Journey Analytics에서 이 데이터 세트를 개인 기반 식별자와 동일한 값을 가진 다른 데이터 세트에 연결할 수 있습니다.
-* Customer Journey Analytics에서 이 데이터 세트를 사용하려면 크로스 채널 여정 분석을 위해 이 [설명서](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-usecases/cross-channel.html?lang=ko)를 참조하세요.
+* Customer Journey Analytics에서 이 데이터 세트를 사용하려면 크로스 채널 여정 분석을 위해 이 [설명서](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-usecases/cross-channel.html)를 참조하세요.

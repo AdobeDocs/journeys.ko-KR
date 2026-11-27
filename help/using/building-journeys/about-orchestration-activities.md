@@ -3,11 +3,8 @@ product: adobe campaign
 title: 오케스트레이션 활동 정보
 description: 오케스트레이션 활동에 대해 알아보기
 badge: label="레거시" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 3c2de723-d990-43f5-b39d-2348de62bbcc
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '87'
 ht-degree: 75%

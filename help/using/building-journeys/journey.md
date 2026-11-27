@@ -3,11 +3,8 @@ product: adobe campaign
 title: 여정 작성 정보
 description: 비즈니스 사용자는 이벤트, 오케스트레이션 및 작업 활동을 통합하여 여정을 빌드하는 방법을 살펴봅니다.
 badge: label="레거시" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 540b5142-9323-4cc1-9b5a-3fa20a5945bf
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '618'
 ht-degree: 28%

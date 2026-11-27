@@ -3,11 +3,8 @@ product: adobe campaign
 title: 여정 간 이동
 description: 여정 간 이동
 badge: label="레거시" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 520376aa-2cb5-46d6-8f21-3e03544f5da1
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '833'
 ht-degree: 12%
@@ -35,7 +32,7 @@ ht-degree: 12%
 
 ## 라이프사이클
 
-여정 A의 **[!UICONTROL Jump]** 활동을 여정 B에 추가했다고 가정해 보겠습니다. 여정 A는 **원본 여정**&#x200B;이고 여정 B, **대상 여정**&#x200B;입니다.
+여정 A의 **[!UICONTROL Jump]** 활동을 여정 B에 추가했다고 가정해 보겠습니다. 여정 A는 **원본 여정**&#x200B;이고 여정 B, **대상 여정**입니다.
 실행 프로세스의 여러 단계는 다음과 같습니다.
 
 **여정 A**&#x200B;이(가) 외부 이벤트에서 트리거되었습니다.

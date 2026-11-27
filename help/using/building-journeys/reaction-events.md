@@ -3,11 +3,8 @@ product: adobe campaign
 title: 반응 이벤트
 description: 반응 이벤트에 대해 알아보기
 badge: label="레거시" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 2f2a2905-1521-48d9-b593-9b31238282a5
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '476'
 ht-degree: 13%
@@ -47,7 +44,7 @@ ht-degree: 13%
 >
 >반응 이벤트는 다른 여정에서 발생하는 이메일, SMS 또는 푸시 작업을 추적할 수 없습니다.
 >
->반응 이벤트는 &quot;추적됨&quot; 유형의 링크에서 클릭을 추적합니다([페이지](https://experienceleague.adobe.com/docs/campaign-standard/using/designing-content/links.html?lang=ko#about-tracked-urls) 참조). 구독 취소 및 미러 페이지 링크는 고려되지 않습니다.
+>반응 이벤트는 &quot;추적됨&quot; 유형의 링크에서 클릭을 추적합니다([페이지](https://experienceleague.adobe.com/docs/campaign-standard/using/designing-content/links.html#about-tracked-urls) 참조). 구독 취소 및 미러 페이지 링크는 고려되지 않습니다.
 
 >[!IMPORTANT]
 >
