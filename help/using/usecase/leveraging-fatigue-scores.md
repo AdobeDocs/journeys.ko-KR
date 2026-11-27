@@ -5,9 +5,10 @@ description: 여정에서 피로도 점수를 활용하는 방법 알아보기
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="레거시" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '263'
 ht-degree: 7%
 ---
 
@@ -17,7 +18,7 @@ ht-degree: 7%
 
 >[!NOTE]
 >
->예측 피로도 점수 기능은 [Adobe Experience Platform 데이터 커넥터](https://experienceleague.adobe.com/docs/campaign-standard/using/integrating-with-adobe-cloud/adobe-experience-platform/data-connector/aep-about-data-connector.html?lang=ko)를 사용하는 고객에게만 제공됩니다.
+>예측 피로도 점수 기능은 [Adobe Experience Platform 데이터 커넥터](https://experienceleague.adobe.com/docs/campaign-standard/using/integrating-with-adobe-cloud/adobe-experience-platform/data-connector/aep-about-data-connector.html)를 사용하는 고객에게만 제공됩니다.
 
 ## 이벤트 구성 {#section_ptb_ws1_ffb}
 

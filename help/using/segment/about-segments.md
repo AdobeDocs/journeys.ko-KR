@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Adobe Experience Platform 세그먼트
 description: Adobe Experience Platform 세그먼트를 구성하는 방법 알아보기
+badge: label="레거시" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,10 +19,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '421'
-ht-degree: 21%
+source-wordcount: '422'
+ht-degree: 22%
 ---
 # Adobe Experience Platform 세그먼트 {#about-segments}
 
@@ -58,4 +59,4 @@ Journey Orchestration에서 대상은 다음 평가 방법 중 하나를 사용�
 
 세그먼트를 처음 정의한 후 자격이 주어지면 프로필이 대상자에 추가됩니다.
 
-이전 데이터를 사용하여 대상자를 다시 채우는 데 최대 24시간이 걸릴 수 있습니다. 대상자를 다시 채운 후 대상자는 계속 최신 상태로 유지되며 언제든 타겟팅할 수 있습니다.
+이전 데이터를 사용하여 대상자를 다시 채우는 데 최대 24시간이 걸릴 수 있습니다. 대상자를 다시 채운 후 대상자는 계속 최신 상태로 유지되며 언제든 타기팅할 수 있습니다.

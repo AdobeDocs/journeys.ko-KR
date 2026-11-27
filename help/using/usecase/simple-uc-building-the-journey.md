@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 여정 구축 - 간소화
 description: 간단한 사용 사례 여정을 작성하는 방법 알아보기
+badge: label="레거시" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 22bcd7f4-03ee-4e4c-b221-9f14aeadded6
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '456'
+source-wordcount: '457'
 ht-degree: 45%
-
 ---
-
 # 여정 구축{#concept_eyw_mcy_w2b}
 
 

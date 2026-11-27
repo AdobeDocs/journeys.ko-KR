@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 여정 작성 정보
 description: 비즈니스 사용자는 이벤트, 오케스트레이션 및 작업 활동을 통합하여 여정을 빌드하는 방법을 살펴봅니다.
+badge: label="레거시" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 540b5142-9323-4cc1-9b5a-3fa20a5945bf
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '617'
+source-wordcount: '618'
 ht-degree: 28%
-
 ---
-
 # 여정 만들기 {#concept_gq5_sqt_52b}
 
 
@@ -24,7 +23,7 @@ ht-degree: 28%
 >_이 설명서는 Journey Optimizer로 대체된 이전 Journey Orchestration 자료를 참조합니다. Journey Orchestration 또는 Journey Optimizer 액세스에 대한 질문이 있는 경우 계정 팀에 문의하십시오._
 
 
-**비즈니스 사용자**&#x200B;가 이 단계를 수행합니다. 여기에서 여정을 만들 수 있습니다. 다양한 이벤트, 오케스트레이션 및 작업 활동을 조합하여 여러 단계로 구성된 크로스 채널 시나리오를 작성할 수 있습니다.
+**비즈니스 사용자**&#x200B;가 이 단계를 수행합니다. 여기에서 여정을 만들 수 있습니다. 다양한 이벤트, 오케스트레이션 및 액션 활동을 조합하여 여러 단계로 구성된 크로스 채널 시나리오를 작성할 수 있습니다.
 
 여정 인터페이스를 통해 팔레트에서 캔버스로 활동을 쉽게 드래그 앤 드롭할 수 있습니다. 활동을 더블 클릭하여 사용 가능한 다음 단계에서 캔버스에 추가할 수도 있습니다. 각 활동에는 프로세스에서 특정 역할과 위치가 있습니다. 활동의 순서가 지정됩니다. 활동이 완료되면, 플로우는 계속되고 다음 활동을 처리하는 등의 작업을 수행합니다.
 

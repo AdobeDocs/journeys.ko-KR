@@ -2,6 +2,7 @@
 product: adobe campaign
 title: AI 서비스 개요
 description: AI 서비스 개요
+badge: label="레거시" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '139'
+source-wordcount: '140'
 ht-degree: 58%
 ---
 # AI 통합 정보 {#ai-overview}
@@ -36,7 +37,7 @@ ht-degree: 58%
 
 Intelligent Services와의 통합을 통해 고객 경험 사용 사례에서 인공 지능과 머신 러닝을 활용할 수 있습니다. 이를 통해 마케팅 분석가가 데이터 과학에 대한 전문 지식 없이도 비즈니스 수준의 구성을 사용하여 기업의 요구 사항에 맞는 예측을 설정할 수 있습니다.
 
-지능형 서비스에 대한 자세한 내용은 [설명서](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/home.html?lang=ko)를 참조하세요.
+지능형 서비스에 대한 자세한 내용은 [설명서](https://experienceleague.adobe.com/docs/experience-platform/intelligent-services/home.html)를 참조하세요.
 
 이 통합을 통해 고객 예측을 활용할 수 있습니다. [고객 AI 활용](../ai-services/leveraging-customer-ai.md)을 참조하세요.
 

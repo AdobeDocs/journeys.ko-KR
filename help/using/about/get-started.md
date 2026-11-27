@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 시작하기
 description: Journey Orchestration을 설정하고 첫 번째 여정을 구축하는 주요 단계를 살펴봅니다.
+badge: label="레거시" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '380'
+source-wordcount: '381'
 ht-degree: 100%
 ---
 # 시작하기{#concept_y4b_4qt_52b}

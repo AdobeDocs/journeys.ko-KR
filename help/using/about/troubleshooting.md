@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 문제 해결
 description: 문제 해결에 대해 자세히 알아보기
+badge: label="레거시" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1091'
+source-wordcount: '1092'
 ht-degree: 87%
 ---
 # 문제 해결{#concept_nlv_bcv_2fb}
@@ -67,7 +68,7 @@ ht-degree: 87%
 
 이러한 도구를 통해 보내는 API 호출이 올바르게 전송되었는지 여부를 확인할 수 있습니다. 오류가 반환되면 호출에 문제가 있는 것입니다. 페이로드, 헤더(특히 조직 ID) 및 대상 URL을 다시 확인하십시오. 어떤 URL을 호출해야 하는지 관리자에게 물어볼 수 있습니다.
 
-이벤트는 소스에서 [!DNL Journey Orchestration]으로 직접 푸시되지 않습니다. [!DNL Journey Orchestration]은(는) Adobe Experience Platform의 수집 API 스트리밍에 의존합니다. 따라서 이벤트 관련 문제가 발생하면 [이 페이지](https://experienceleague.adobe.com/docs/experience-platform/ingestion/streaming/troubleshooting.html?lang=ko)에서 수집 API 스트리밍 문제 해결을 참조할 수 있습니다.
+이벤트는 소스에서 [!DNL Journey Orchestration]으로 직접 푸시되지 않습니다. [!DNL Journey Orchestration]은(는) Adobe Experience Platform의 수집 API 스트리밍에 의존합니다. 따라서 이벤트 관련 문제가 발생하면 [이 페이지](https://experienceleague.adobe.com/docs/experience-platform/ingestion/streaming/troubleshooting.html)에서 수집 API 스트리밍 문제 해결을 참조할 수 있습니다.
 
 ## 사람들이 여정에 들어오는지 확인{#section_x4v_zzs_dgb}
 

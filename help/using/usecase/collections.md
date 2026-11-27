@@ -7,9 +7,10 @@ exl-id: 9ed62a74-3c51-4f15-af8a-d530ddf80b51
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="레거시" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '477'
+source-wordcount: '478'
 ht-degree: 18%
 ---
 # 사용자 정의 작업으로 컬렉션을 동적으로 보내기{#passing-collection}

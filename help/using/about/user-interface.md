@@ -2,6 +2,7 @@
 product: adobe campaign
 title: 사용자 인터페이스
 description: 사용자 인터페이스에 대해 자세히 알아보기
+badge: label="레거시" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '988'
+source-wordcount: '989'
 ht-degree: 89%
 ---
 # 사용자 인터페이스{#concept_rcq_lqt_52b}
@@ -49,14 +50,14 @@ Experience Cloud 홈 페이지의 **[!UICONTROL Quick access]** 섹션에서 [!D
 >[!CONTEXTUALHELP]
 >id="jo_home"
 >title="여정 목록"
->abstract="여정 목록에서는 모든 여정을 한꺼번에 표시하여 해당 상태를 확인하고 기본적인 작업을 수행할 수 있습니다."
+>abstract="여정 목록에서는 모든 여정을 한꺼번에 보고 상태를 확인하고 기본적인 작업을 수행할 수 있습니다."
 >additional-url="https://images-tv.adobe.com/mpcv3/38af62cb-9390-4bc0-a576-d336849adb97_1574809570.1920x1080at3000_h264.mp4" text="데모 비디오 보기"
 
 상단 메뉴에서는 **[!UICONTROL Home]**(여정), **[!UICONTROL Data Sources]**, **[!UICONTROL Events]**, **[!UICONTROL Actions]**&#x200B;과 같은 [!DNL Journey Orchestration]의 다양한 기능 간을 이동할 수 있습니다.
 
 ![](../assets/journey2.png)
 
-화면 오른쪽 위의 ![](../assets/icon-context.png) 아이콘을 클릭하면 상황별 도움말이 표시됩니다. 여정, 이벤트, 작업, 데이터 소스 등의 다양한 [!DNL Journey Orchestration] 목록 화면에서 이 아이콘이 제공됩니다. 따라서 현재 사용 중인 기능의 간략한 설명을 확인하고 관련 문서와 비디오에 액세스할 수 있습니다.
+화면 오른쪽 위의 ![](../assets/icon-context.png) 아이콘을 클릭하면 상황별 도움말이 표시됩니다. 여정, 이벤트, 작업, 데이터 소스 등의 다양한 [!DNL Journey Orchestration] 목록 화면에서 이 아이콘이 제공됩니다. 이를 통해 현재 기능의 간략한 설명을 확인하고 관련 문서와 비디오에 액세스할 수 있습니다.
 
 ![](../assets/journey2bis.png)
 
@@ -64,7 +65,7 @@ Experience Cloud 홈 페이지의 **[!UICONTROL Quick access]** 섹션에서 [!D
 
 **[!UICONTROL Home]**,**[!UICONTROL Data Sources]**, **[!UICONTROL Events]** 및 **[!UICONTROL Actions]** 목록의 검색 창에서는 특정 항목을 검색할 수 있습니다.
 
-목록 왼쪽 위의 필터 아이콘을 클릭하면 **[!UICONTROL Filters]**&#x200B;에 액세스할 수 있습니다. 필터 메뉴에서는 표시된 요소를 다양한 조건에 따라 필터링할 수 있습니다. 예를 들어 특정 유형이나 상태의 요소, 직접 만든 요소 또는 지난 30일 동안 수정한 요소만 표시하도록 선택할 수 있습니다.
+목록 왼쪽 위의 필터 아이콘을 클릭하면 **[!UICONTROL Filters]**&#x200B;에 액세스할 수 있습니다. 필터 메뉴에서는 표시된 요소를 다양한 조건에 따라 필터링할 수 있습니다. 특정 유형이나 상태의 요소, 직접 만든 요소 또는 지난 30일 동안 수정된 요소만 표시하도록 선택할 수 있습니다.
 
 **[!UICONTROL Data Sources]**, **[!UICONTROL Events]** 및 **[!UICONTROL Actions]** 목록에서 **[!UICONTROL Creation filters]**&#x200B;을(를) 사용하여 만든 날짜와 사용자를 기준으로 필터링합니다. 예를 들어 지난 30일 동안 만든 이벤트만 표시하도록 선택할 수 있습니다.
 
@@ -98,7 +99,7 @@ Experience Cloud 홈 페이지의 **[!UICONTROL Quick access]** 섹션에서 [!D
 
 >[!NOTE]
 >
->스키마 조합에서 필드를 선택하면 친숙한 이름이 검색되지 않습니다.
+>스키마의 합집합에서 필드를 선택하면 친숙한 이름이 검색되지 않습니다.
 
 ## 접근성{#accessibility}
 
@@ -180,7 +181,7 @@ Journey Optimizer의 특정 부분에서 다음 단축키를 사용할 수 있�
     <td>T</td>
   </tr>
   <tr>
-    <td>이벤트 기반 여정에서 이벤트 트리거</td>
+    <td>이벤트 기반 여정에서 이벤트 트리거하기</td>
     <td>E</td>
   </tr>
   <tr>
@@ -223,7 +224,7 @@ Journey Optimizer의 특정 부분에서 다음 단축키를 사용할 수 있�
     <td>필드 두 번 클릭</td>
   </tr>
   <tr>
-    <td>XDM 필드 검색</td>
+    <td>XDM 필드 탐색</td>
     <td>노드의 모든 필드 선택</td>
     <td>상위 노드 선택</td>
   </tr>

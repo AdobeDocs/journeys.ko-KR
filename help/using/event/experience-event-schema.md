@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Journey Orchestration 이벤트에 대한 ExperienceEvent 스키마 정보
 description: Journey Orchestration 이벤트에 대한 ExperienceEvent 스키마에 대해 알아보기
+badge: label="레거시" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '786'
+source-wordcount: '787'
 ht-degree: 10%
 ---
 # [!DNL Journey Orchestration] 이벤트에 대한 ExperienceEvent 스키마 정보
@@ -89,7 +90,7 @@ Adobe Experience Platform을 사용하면 한 데이터 세트를 다른 데이�
 
 >[!NOTE]
 >
->[Experience Platform 설명서](https://experienceleague.adobe.com/docs/platform-learn/tutorials/schemas/configure-relationships-between-schemas.html?lang=ko)에서 스키마 관계에 대해 자세히 알아보세요.
+>[Experience Platform 설명서](https://experienceleague.adobe.com/docs/platform-learn/tutorials/schemas/configure-relationships-between-schemas.html?lang=en)에서 스키마 관계에 대해 자세히 알아보세요.
 
 그런 다음 Journey Orchestration에서 연결된 테이블의 모든 필드를 활용할 수 있습니다.
 

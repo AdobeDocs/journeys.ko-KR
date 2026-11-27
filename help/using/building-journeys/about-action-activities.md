@@ -2,17 +2,16 @@
 product: adobe campaign
 title: 작업 활동 정보
 description: 작업 활동에 대해 알아보기
+badge: label="레거시" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 5436602f-af7a-41db-8b10-d3d28a6d0cd0
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '231'
+source-wordcount: '232'
 ht-degree: 44%
-
 ---
-
 # 작업 활동 정보 {#concept_hbj_hrt_52b}
 
 

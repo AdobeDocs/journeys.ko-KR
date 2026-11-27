@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Journey Orchestration 제한 사항
 description: Journey Orchestration 제한 사항에 대해 자세히 알아보기
+badge: label="레거시" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '637'
+source-wordcount: '638'
 ht-degree: 60%
 ---
 # 제한 사항 {#limitations}
@@ -45,7 +46,7 @@ ht-degree: 60%
 ## 일반 작업 제한 사항
 
 * 오류가 발생하면 시스템에서 세 번 다시 시도합니다. 수신된 오류 메시지에 따라 재시도 횟수를 조정할 수 없습니다. 
-* 기본 제공 **반응** 이벤트를 사용하면 기본 작업에 반응할 수 있습니다([페이지](../building-journeys/reaction-events.md) 참조). 사용자 지정 작업을 통해 보낸 메시지에 반응하려면 전용 이벤트를 구성해야 합니다. 
+* 기본 제공 **반응** 이벤트를 사용하면 기본 작업에 반응할 수 있습니다([페이지](../building-journeys/reaction-events.md) 참조). 사용자 정의 액션을 통해 보낸 메시지에 반응하려면 전용 이벤트를 구성해야 합니다. 
 
 ## 여정 버전 제한 사항 {#journey-versions-limitations}
 
@@ -58,26 +59,22 @@ ht-degree: 60%
 
 * 처리량 제한으로 인해 **세그먼트 자격** 활동을 Adobe Campaign Standard 트랜잭션 메시지와 함께 사용할 수 없습니다. [Adobe Campaign Standard 제품 설명](https://helpx.adobe.com/kr/legal/product-descriptions/campaign-standard.html)을 참조하세요. 
  
-
 ## 사용자 지정 작업 제한 사항
 
-* 사용자 정의 작업 URL은 동적 매개 변수를 지원하지 않습니다. 
+* 사용자 정의 액션 URL은 동적 매개 변수를 지원하지 않습니다. 
 * POST 및 PUT 호출 메서드만 지원됩니다. 
 * 쿼리 매개 변수 또는 헤더의 이름은 “.” 또는 &quot;$&quot;로 시작하면 안 됩니다. 
 * IP 주소는 허용되지 않습니다. 
 * 내부 Adobe 주소(.adobe.) 허용되지 않습니다.
  
-
 ## Adobe Campaign 작업 제한 사항
 
 * Adobe Campaign Standard 트랜잭션 메시지는 주어진 인스턴스에 대해 채널 전체에서 시간당 최대 50,000개의 메시지 크기가 있습니다. [Adobe Campaign Standard 제품 설명](https://helpx.adobe.com/kr/legal/product-descriptions/campaign-standard.html)을 참조하세요. 
  
-
 ## 이벤트 제한 사항
 
 * 시스템 생성 이벤트의 경우 고유한 오케스트레이션 ID를 얻으려면 먼저 고객 여정을 시작하는 데 사용되는 스트리밍 데이터를 Journey Orchestration 내에서 구성해야 합니다. 이 오케스트레이션 ID는 Adobe Experience Platform으로 들어오는 스트리밍 페이로드에 추가되어야 합니다. 이 제한은 규칙 기반 이벤트에는 적용되지 않습니다.
  
-
 ## 데이터 소스 제한 사항
 
 * 고객 여정 내에서 외부 데이터 소스를 활용하여 실시간으로 외부 데이터를 조회할 수 있습니다. 이러한 소스는 REST API를 통해 사용할 수 있어야 하고 JSON을 지원하고 요청 볼륨을 처리할 수 있어야 합니다.
